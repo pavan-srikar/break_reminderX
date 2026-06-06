@@ -26,11 +26,5 @@ X-KDE-autostart-enabled=true
 ```
 
 replace the path with your actual script path, save, done.
-verify your path real quick:
-
-```
-bashwhich python  # make sure it's the right python
-realpath break_reminder.py  # get full path
-```
 
 log out and back in to test
